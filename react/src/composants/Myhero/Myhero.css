@@ -1,0 +1,294 @@
+
+/* === SECTION HERO PRINCIPALE === */
+.hero-section {
+  height: 50vh;
+  background-color: #C1DCDC;
+  border-radius: 20px;
+  padding: 0 40px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  margin: 50px auto;         /* ✅ centre horizontalement */
+  max-width: 1200px;          /* ✅ limite la largeur */
+  width: 100%;                /* pour que le max-width soit pris en compte */
+}
+
+
+.hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 1200px;
+  gap: 40px;
+}
+
+/* Texte à gauche */
+.hero-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 20px;
+  padding-top: 20px;
+}
+
+.hero-left h1 {
+  font-size: 60px;
+  font-weight: bold;
+  line-height: 1.1;
+  margin: 0;
+  color: #000;
+}
+
+/* Statistiques */
+.stats {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 15px;
+}
+
+.stat h2 {
+  font-size: 22px;
+  margin: 0;
+}
+
+.stat p {
+  margin: 0;
+  color: #444;
+  font-size: 13px;
+}
+
+.separator {
+  width: 1px;
+  height: 40px;
+  background-color: #aaa;
+}
+
+/* Barre de recherche */
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 15px;
+  padding: 8px 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 600px;
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  flex: 1;
+  padding: 10px 14px;
+  font-size: 16px;
+  border-radius: 30px;
+}
+
+.search-bar button {
+  background: #d1c6c6;
+  border-radius: 20px;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 6px 12px;
+  border: none;
+}
+
+/* Partie droite */
+.hero-right {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 100%;
+}
+
+/* Fond décoratif derrière la plante */
+.plant-background {
+  position: absolute;
+  width: 200px;
+  bottom: 0;
+  z-index: 0;
+  opacity: 0.6;
+}
+
+/* Image de la plante */
+.main-plant {
+  position: relative;
+  width: 260px;
+  bottom: 0;
+  z-index: 1;
+}
+
+/* Flèches */
+.arrow-left,
+.arrow-right {
+  position: absolute;
+  width: 60px;
+  height: auto;
+  z-index: 5;
+  transition: transform 0.3s ease;
+}
+
+.arrow-left {
+  bottom: 10px;
+  left: 20px;
+  transform: rotate(15deg);
+  width: 130px;
+}
+
+.arrow-right {
+  top: -15px;
+  right: 20px;
+  transform: rotate(-15deg);
+  width: 100px;
+}
+
+.arrow-left:hover,
+.arrow-right:hover {
+  transform: scale(1.1) rotate(0deg);
+}
+
+/* === SECTION BEST SELLING === */
+/* S'assure que toutes les cartes ont la même hauteur automatiquement */
+
+.best-selling-wrapper {
+  margin-bottom: 40px;
+  padding: 0 40px;
+  height: 45vh ;
+  overflow:0 40px ;
+
+}
+
+.best-selling-container {
+  max-height: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Cartes plantes & texte (même base) */
+.plant-card,
+{
+  border-radius: 35px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+  height: 100%;
+}
+
+/* Hover uniforme */
+.plant-card:hover,
+.text-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Style image dans les cartes plantes */
+.plant-card img {
+  width: 100%;
+  height: 70%;
+  object-fit: cover;
+  display: block;
+  border-radius: 20px;
+}
+
+/* Texte des cartes */
+.plant-card p,
+.text-card p {
+  margin: 0;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Spécificités de la carte texte */
+.text-card {
+  background-color: #fff;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.text-card h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.text-card p {
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.text-card button {
+  background-color: #d9f3ed;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 500;
+}
+/* === SECTION ABOUT US === */
+/* === SECTION ABOUT US === */
+/* === ABOUT US === */
+.about-section {
+  text-align: center;
+  padding: 60px 20px;
+  background: #ffffff;
+}
+
+.about-title {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.about-subtitle {
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.about-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.about-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 280px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+}
+
+.icon-circle {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #c7e1ee; /* bleu-gris */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.icon-circle img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
